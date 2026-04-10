@@ -17,11 +17,13 @@ Build a tool that takes a comment letter PDF and extracts the individual comment
 ```json
 [
   {
-    "id": "DFW-1",
-    "commenter": "California Department of Fish and Wildlife",
-    "page": 3,
-    "text": "...",
-    "topic_guess": "Biological Resources"
+    "comment_id": "2",
+    "agency": "California Department of Fish and Wildlife",
+    "commenter": "Caitlyn Oswalt",
+    "title": "Environmental Scientist",
+    "comment": "Issue: Work in the flowing portion of the Hangtown Creek could cause turbidity, siltation, or pollution downstream. Flows downstream should be provided during all times that the natural flow would have supported aquatic life. Said flows should be sufficient quality and quantity, and of appropriate temperature to support fish and other aquatic life both above and below the diversion.\nRecommendation: CDFW recommends if work in the flowing portion of the creek is unavoidable, the entire creek flow should be diverted around or through the work area during the excavation and/or construction operations. Creek flow should be diverted using gravity flow through temporary culverts/pipes/k-rails or pumped around the work site with the use of hoses. When a temporary dam or other artificial obstruction is being constructed, maintained, or placed in operation, sufficient water should at all times be allowed to pass downstream to maintain aquatic life below the dam pursuant to Section 5937 of the Fish and Game Code. Any temporary dam or other artificial obstruction constructed should only be built from clean materials such as, gravel bags, water dams, or clean/washed gravel which will cause little or no siltation. The City should divert flow in a manner that prevents turbidity, siltation, or pollution and provides flow downstream.",
+    "comment_summary": "CDFW states that in-creek work could degrade Hangtown Creek through turbidity, siltation, or pollution and requests full flow diversion around or through the work area, maintenance of sufficient downstream flows for aquatic life under Fish and Game Code section 5937, and use of clean temporary dam materials.",
+    "sch_number": "2024110681"
   }
 ]
 ```
