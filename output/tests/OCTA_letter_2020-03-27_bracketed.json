@@ -1,0 +1,37 @@
+{
+  "filename": "OCTA_letter_2020-03-27.pdf",
+  "total_comments": 2,
+  "comments": [
+    {
+      "comment_id": "OCTA-1",
+      "comment_number": 1,
+      "commenter": "Dan Phu",
+      "title": "Manager, Environmental Programs",
+      "agency": "Orange County Transportation Authority",
+      "text": "Thank you for keeping OCTA apprised of the Santa Ana\u2019s \u201cGolden City Beyond: A Shared Vision\u201d General Plan. Please continue to coordinate with OCTA on the Master Plan of Arterial Highways/Circulation Element and the Orange County Master Plan of Arterial Highways.",
+      "comment_summary": "OCTA requests continued coordination with the City of Santa Ana on the Master Plan of Arterial Highways and Circulation Element.",
+      "topic_guess": "Transportation",
+      "page": 1,
+      "section_label": null,
+      "confidence": "high",
+      "sch_number": null
+    },
+    {
+      "comment_id": "OCTA-2",
+      "comment_number": 2,
+      "commenter": "Dan Phu",
+      "title": "Manager, Environmental Programs",
+      "agency": "Orange County Transportation Authority",
+      "text": "Please note that First Street, Irvine Boulevard, Harbor Boulevard, Edinger Avenue, and Warner Avenue are part of the Congestion Management Program Highway System and should be analyzed as such for any potential traffic impacts.",
+      "comment_summary": "OCTA advises that specific streets are part of the Congestion Management Program Highway System and should be analyzed for traffic impacts.",
+      "topic_guess": "Transportation",
+      "page": 1,
+      "section_label": null,
+      "confidence": "high",
+      "sch_number": null
+    }
+  ],
+  "letter_type": "agency_formal",
+  "processing_notes": "[OCTA] The letter is straightforward with two distinct comments related to transportation planning and traffic impact analysis.; Text coverage: 41%",
+  "is_multi_commenter": false
+}

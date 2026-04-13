@@ -1,0 +1,26 @@
+[
+  {
+    "file": "CDFW_letter_2020-03-26.pdf",
+    "status": "success",
+    "total_comments": 7,
+    "is_multi_commenter": false
+  },
+  {
+    "file": "OCSD_letter_2020-04-02.pdf",
+    "status": "success",
+    "total_comments": 7,
+    "is_multi_commenter": true
+  },
+  {
+    "file": "OCTA_letter_2020-03-27.pdf",
+    "status": "success",
+    "total_comments": 2,
+    "is_multi_commenter": false
+  },
+  {
+    "file": "Public_Law_Center_letter_2020-03-27.pdf",
+    "status": "success",
+    "total_comments": 9,
+    "is_multi_commenter": true
+  }
+]
